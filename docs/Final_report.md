@@ -281,5 +281,3 @@ Runtime (r = 0.37, F = 582.3) is the strongest single continuous predictor of ra
 | movies_features.csv | 4,352 × 43 | Feature-engineered dataset |
 | hypothesis_testing_results.csv | 136 comparisons | Welch results, adjusted p-values, Cohen's d |
 | genre_descriptive_statistics.csv | 17 genres | Count, mean, SD, min, max |
-
-**Final Colab notebook:** [PASTE FINAL NOTEBOOK LINK HERE]
