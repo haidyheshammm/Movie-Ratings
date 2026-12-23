@@ -61,3 +61,7 @@ The full report is in [`docs/Final_report.md`](docs/Final_report.md).
 - The data is a single snapshot, and the early decades have very few movies.
 - Genre groups overlap, because most movies have several genres.
 - The model explains only part of the rating differences, so predictions are rough estimates.
+- 
+## Live Demo
+You can try the Movie Ratings Prediction GUI here:
+[Movie Ratings Streamlit App](https://movie-ratings-5cjkwkairsfgtcunffcign.streamlit.app/)
